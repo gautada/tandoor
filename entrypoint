@@ -19,6 +19,11 @@ container_entrypoint() {
     #     /usr/bin/yarn build
     #     /bin/rm /bin/rm -rvf babel.config.js babel.config.js.c node_modules/ package.json tsconfig.json
     # fi
+    
+    # Ensure media directory exists and has correct permissions
+    export MEDIA_ROOT=/mnt/volumes/data/mediafiles
+    mkdir -p "${MEDIA_ROOT}"
+    
     cd /opt/recipes
     . /opt/recipes/boot.sh 
     # tail -f /dev/null

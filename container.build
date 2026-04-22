@@ -97,6 +97,7 @@ USER $USER
 VOLUME /mnt/volumes/backup
 VOLUME /mnt/volumes/configmaps
 VOLUME /mnt/volumes/container
+VOLUME /mnt/volumes/data
 VOLUME /mnt/volumes/secrets
 EXPOSE 8080/tcp
 WORKDIR /home/$USER

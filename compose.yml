@@ -33,6 +33,7 @@ services:
       - "Container:/mnt/volumes/container"
       - "Backup:/mnt/volumes/backup"
       - "Configmaps:/mnt/volumes/configmaps"
+      - "Data:/mnt/volumes/data"
       - "Secrets:/mnt/volumes/secrets"
 
 volumes:
@@ -47,6 +48,10 @@ volumes:
   Configmaps:
     external: true
     name: "Configmaps"
+    
+  Data:
+    external: true
+    name: "Data"
     
   Secrets:
     external: true
